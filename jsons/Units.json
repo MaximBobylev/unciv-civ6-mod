@@ -289,9 +289,9 @@
 		"strength": 39,
 		"cost": 110,
 		"requiredTech": "Iron Working",
-		"obsoleteTech": "Gunpowder",
+		"obsoleteTech": "Apprenticeship",
 		"requiredResource": "Iron",
-		"upgradesTo": "Musketman",
+		"upgradesTo": "Man-At-Arms",
 		"uniques": [
 			"Can see over obstacles",
 			"Double movement in [Forest]",
@@ -936,9 +936,9 @@
 		"strength": 36,
 		"cost": 100,
 		"requiredTech": "Horseback Riding",
-		"obsoleteTech": "Castles",
+		"obsoleteTech": "Stirrups",
 		"requiredResource": "Horses",
-		"upgradesTo": "Courser",
+		"upgradesTo": "Knight",
 		"promotions": [
 			"Charge"
 		],
@@ -970,8 +970,8 @@
 		"strength": 42,
 		"cost": 120,
 		"requiredTech": "Horseback Riding",
-		"obsoleteTech": "Combustion",
-		"upgradesTo": "Tank",
+		"obsoleteTech": "Ballistics",
+		"upgradesTo": "Cuirassier",
 		"uniques": [
 			"[-25]% Strength for enemy [Military] units in adjacent [All] tiles"
 		],
@@ -1138,9 +1138,9 @@
 		"unitType": "Land Ranged",
 		"movement": 4,
 		"range": 1,
-		"strength": 17,
+		"strength": 20,
 		"rangedStrength": 24,
-		"cost": 50,
+		"cost": 100,
 		"requiredTech": "Horseback Riding",
 		"obsoleteTech": "Machinery",
 		"upgradesTo": "Crossbowman",
@@ -1195,8 +1195,8 @@
 		"rangedStrength": 35,
 		"cost": 120,
 		"requiredTech": "Engineering",
-		"obsoleteTech": "Steel",
-		"upgradesTo": "Bombard",
+		"obsoleteTech": "Military Engineering",
+		"upgradesTo": "Trebuchet",
 		"uniques": [
 			"Must set up to ranged attack"
 		],
@@ -1227,8 +1227,8 @@
 		"rangedStrength": 60,
 		"cost": 200,
 		"requiredTech": "Military Engineering",
-		"obsoleteTech": "Guidance Systems",
-		"upgradesTo": "Artillery",
+		"obsoleteTech": "Metal Casting",
+		"upgradesTo": "Bombard",
 		"attackSound": "elephant"
 	},
 	{
@@ -1577,7 +1577,7 @@
 		"movement": 4,
 		"strength": 42,
 		"rangedStrength": 72,
-		"cost": 240,
+		"cost": 280,
 		"obsoleteTech": "Electricity",
 		"upgradesTo": "Submarine",
 		"uniques": [
@@ -2075,7 +2075,7 @@
 		"name": "Archaeologist",
 		"unitType": "Civilian",
 		"movement": 4,
-		"cost": 133,
+		"cost": 400,
 		"uniques": [
 			"Only available <after adopting [Natural History]>",
 			"Can instantly construct a [Archaeological Dig] improvement <by consuming this unit>"

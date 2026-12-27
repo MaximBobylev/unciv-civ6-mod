@@ -789,9 +789,9 @@
 	{
 		"name": "Etemenanki",
 		"isWonder": true,
-		"cost": 180,
+		"cost": 220,
 		"science": 2,
-		"requiredTech": "Pottery",
+		"requiredTech": "Writing",
 		"uniques": [
 			"[+2 Production, +1 Science] from every [Marsh]",
 			"[+1 Production, +1 Science] from [Flood plains] tiles [in this city]",
@@ -1392,7 +1392,7 @@
 	{
 		"name": "Oxford University",
 		"isWonder": true,
-		"cost": 1450,
+		"cost": 1240,
 		"percentStatBonus": {
 			"science": 20
 		},
@@ -1562,7 +1562,7 @@
 	{
 		"name": "Amundsen-Scott Research Station",
 		"isWonder": true,
-		"cost": 1740,
+		"cost": 1620,
 		"greatPersonPoints": {
 			"Great Scientist": 5
 		},
@@ -1579,7 +1579,7 @@
 	{
 		"name": "Sydney Opera House",
 		"isWonder": true,
-		"cost": 1740,
+		"cost": 1850,
 		"culture": 8,
 		"specialistSlots": {
 			"Artist": 3
@@ -1704,7 +1704,7 @@
 	},
 	{
 		"name": "Water Mill",
-		"cost": 65,
+		"cost": 80,
 		"food": 1,
 		"production": 1,
 		"uniques": [
@@ -2620,7 +2620,7 @@
 	},
 	{
 		"name": "Nuclear Power Plant",
-		"cost": 360,
+		"cost": 480,
 		"requiredBuilding": "Factory",
 		"specialistSlots": {
 			"Engineer": 1
@@ -3881,24 +3881,6 @@
 		],
 	},
 	{
-		"name": "Meritocracy",
-		"cost": 1,
-		"hurryCostModifier": -100,
-		"requiredResource": "Economic Policy Slots",
-		"uniques": [
-			"Only available <after adopting [Civil Service]>",
-			"Can only be built <in [in capital] cities>",
-			"Destroyed when the city is captured",
-			"[+1 Culture] from every [Campus District]",
-			"[+1 Culture] from every [Commercial Hub District]",
-			"[+1 Culture] from every [Encampment District]",
-			"[+1 Culture] from every [Harbor District]",
-			"[+1 Culture] from every [Holy Site District]",
-			"[+1 Culture] from every [Industrial Zone District]",
-			"[+1 Culture] from every [Theatre Square District]",
-		],
-	},
-	{
 		"name": "Retainers",
 		"cost": 1,
 		"hurryCostModifier": -100,
@@ -3922,19 +3904,6 @@
 			"Destroyed when the city is captured",
 			"[+1 Happiness] [in all cities] <in cities with at least [10] [Population]>",
 			"[10]% Food is carried over after population increases [in all cities] <in cities with at least [10] [Population]>",
-		],
-	},
-	{
-		"name": "Sack",
-		"cost": 1,
-		"hurryCostModifier": -100,
-		"requiredResource": "Military Policy Slots",
-		"uniques": [
-			"Only available <after adopting [Mercenaries]>",
-			"Only available <before adopting [Scorched Earth]>",
-			"Can only be built <in [in capital] cities>",
-			"Destroyed when the city is captured",
-			"[+100]% Yield from pillaging tiles",
 		],
 	},
 	{
@@ -4614,17 +4583,6 @@
 		],
 	},
 	{
-		"name": "Police State",
-		"cost": 1,
-		"hurryCostModifier": -100,
-		"requiredResource": "Diplomatic Policy Slots",
-		"uniques": [
-			"Only available <after adopting [Ideology]>",
-			"Can only be built <in [in capital] cities>",
-			"[+1] Sight <for [Spy] units>",
-		],
-	},
-	{
 		"name": "Economic Union",
 		"cost": 1,
 		"hurryCostModifier": -100,
@@ -4668,18 +4626,6 @@
 			"Only available <before adopting [Globalization]>",
 			"Can only be built <in [in capital] cities>",
 			"[+33]% Strength <for [Military] units> <when fighting in [Friendly Land] tiles> <before adopting [Globalization]>",
-		],
-	},
-	{
-		"name": "Arsenal of Democracy",
-		"cost": 1,
-		"hurryCostModifier": -100,
-		"requiredResource": "Diplomatic Policy Slots",
-		"uniques": [
-			"Only available <after adopting [Suffrage]>",
-			"Can only be built <in [in capital] cities>",
-			"[+100]% [Food] from City-States",
-			"[+100]% [Production] from City-States",
 		],
 	},
 	{

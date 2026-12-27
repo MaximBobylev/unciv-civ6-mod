@@ -335,7 +335,7 @@
 	{
 		"name": "Oil",
 		"resourceType": "Strategic",
-		"revealedBy": "Steel",
+		"revealedBy": "Refining",
 		"terrainsCanBeFoundOn": [
 			"Desert",
 			"Coast",
@@ -344,7 +344,7 @@
 			"Marsh",
 			"Jungle"
 		],
-		"production": 2,
+		"production": 3,
 		"improvedBy": [
 			"Oil well"
 		],
@@ -550,7 +550,7 @@
 			"Jungle",
 			"Forest"
 		],
-		"culture": 1,
+		"faith": 1,
 		"improvedBy": [
 			"Plantation"
 		],
@@ -582,6 +582,7 @@
 			"Hill"
 		],
 		"gold": 1,
+		"production": 1,
 		"improvedBy": [
 			"Quarry"
 		],
@@ -611,7 +612,7 @@
 			"Plains",
 			"Desert"
 		],
-		"culture": 2,
+		"faith": 1,
 		"improvedBy": [
 			"Plantation"
 		],
@@ -705,7 +706,7 @@
 			"Coast",
 			"Lakes"
 		],
-		"culture": 1,
+		"faith": 1,
 		"improvedBy": [
 			"Fishing Boats"
 		],
@@ -722,6 +723,7 @@
 			"Tundra"
 		],
 		"food": 1,
+		"gold": 1,
 		"improvedBy": [
 			"Mine"
 		],
@@ -811,7 +813,7 @@
 			"Grassland",
 			"Plains"
 		],
-		"culture": 1,
+		"faith": 1,
 		"improvedBy": [
 			"Plantation"
 		],

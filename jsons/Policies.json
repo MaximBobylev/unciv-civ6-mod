@@ -85,7 +85,6 @@ Wonder enabled:
 				"uniques": [
 "Comment [Policies enabled: 
 * Professional Army
-* Sack
 * Trade Confederacy
 Units enabled:
 * Jong]",
@@ -192,7 +191,7 @@ Mekewap:
 * +1 Food for every 2 adjacent Mekewaps]",
 //"[3] free [Envoy] units appear",
 ],
-				"requires": ["Natural History","Urbanization"],
+				"requires": ["Natural History"],
 				"row": 17,
 				"column": 2
 			},
@@ -224,7 +223,6 @@ Policies enabled:
 * Thei Finest Hour
 * Economic Union
 * New Deal
-* Arsenal of Democracy
 Policies obsolete:
 * Liberalism
 * Medina Quarter
@@ -344,7 +342,7 @@ Tile impromements enabled:
 "Enables Open Borders agreements",
 "[-10]% Culture cost of adopting new Policies",
 ],
-				"requires": ["Craftsmanship"],
+				"requires": ["Foreign Trade"],
 				"row": 4,
 				"column": 4
 			},
@@ -572,8 +570,7 @@ Wonders enabled:
 			{
 				"name": "Ideology",
 				"uniques": [
-"Comment [Policies enabled:
-* Police State]",
+"Comment [Police State was removed in Gathering Storm]",
 ],
 				"requires": ["Mass Media","Mobilization"],
 				"row": 18,
@@ -792,7 +789,6 @@ Buildings enabled:
 				"uniques": [
 "Comment [Policies enabled:
 * Retainers
-* Meritocracy
 * Civil Prestige
 Wonders enabled:
 * Meenakshi Temple 
@@ -840,7 +836,7 @@ Wonders enabled:
 Tile improvements enabled:
 * Golf Course]",
 ],
-				"requires": ["Divine Right"],
+				"requires": ["Guilds","Divine Right"],
 				"row": 12,
 				"column": 11
 			},
@@ -855,7 +851,7 @@ Policies obsolete:
 * Urban Planning]",
 "Remove [Urban Planning] [in capital] <upon turn start> <after adopting [The Enlightenment]>",
 ],
-				"requires": ["Diplomatic Service"],
+				"requires": ["Humanism","Diplomatic Service"],
 				"row": 13,
 				"column": 8
 			},
@@ -882,18 +878,16 @@ Wonders enabled:
 * Military Organization
 Policies Obsolete:
 * Raid
-* Sack
 * Colonization
 * Land Surveyors
 * Strategos]",
 //"[2] free [Envoy] units appear",
 "Remove [Raid] [in capital] <upon turn start> <after adopting [Scorched Earth]>",
-"Remove [Sack] [in capital] <upon turn start> <after adopting [Scorched Earth]>",
 "Remove [Colonization] [in capital] <upon turn start> <after adopting [Scorched Earth]>",
 "Remove [Land Surveyors] [in capital] <upon turn start> <after adopting [Scorched Earth]>",
 "Remove [Strategos] [in capital] <upon turn start> <after adopting [Scorched Earth]>",
 ],
-				"requires": ["Civil Engineering","Nationalism"],
+				"requires": ["Nationalism"],
 				"row": 16,
 				"column": 7
 			},
@@ -906,7 +900,7 @@ Policies obsolete:
 * Conscription]",
 "Remove [Conscription] [in capital] <upon turn start> <after adopting [Mobilization]>",
 ],
-				"requires": ["Urbanization"],
+				"requires": ["Urbanization","Scorched Earth"],
 				"row": 17,
 				"column": 11
 			},
