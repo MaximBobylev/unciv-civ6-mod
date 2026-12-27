@@ -304,7 +304,6 @@
 				"cost": 390,
 				"row": 6,
 				"prerequisites": [
-					"Horseback Riding",
 					"Apprenticeship"
 				],
 				"quote": "'Betwixt the stirrup and the ground, Mercy I asked, mercy I found.' - William Camden"
@@ -375,8 +374,7 @@
 				"row": 6,
 				"prerequisites": [
 					"Military Engineering",
-					"Stirrups",
-					"Apprenticeship"
+					"Stirrups"
 				],
 				"quote": "'The real use of gunpowder is to make all men tall.' - Thomas Carlyle"
 			},
@@ -656,7 +654,6 @@
 				"name": "Combined Arms",
 				"row": 6,
 				"prerequisites": [
-					"Steel",
 					"Combustion"
 				],
 				"quote": "'Better to fight for something than live for nothing.' - George S. Patton"
