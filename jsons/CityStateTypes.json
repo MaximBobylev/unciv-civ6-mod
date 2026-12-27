@@ -294,9 +294,9 @@
         ],
         "allyBonusUniques": [
             "[+15]% Production when constructing [Military] units [in all cities] <in cities with a [Barracks]>",
-            "[+25]%  Strength <for [Melee] units> <vs cities> <when attacking>",
-            "[+25]%  Strength <for [Light Cavalry] units> <vs cities> <when attacking>",
-            "[+25]%  Strength <for [Heavy Cavalry] units> <vs cities> <when attacking>",
+            "[+25]% Strength <for [Melee] units> <vs cities> <when attacking>",
+            "[+25]% Strength <for [Light Cavalry] units> <vs cities> <when attacking>",
+            "[+25]% Strength <for [Heavy Cavalry] units> <vs cities> <when attacking>",
         ],
         "color": [
             202,
